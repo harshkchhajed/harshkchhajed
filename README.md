@@ -13,14 +13,14 @@
 
 ## What I build
 
-- **ARBot** ([site](https://cake.wpi.edu/arbot-website/) · [code](https://github.com/cake-lab/ARBot)): a ROS 2 real-time teleoperation-and-replay framework driving a 6-DoF PiPER arm with a position-based QP + damped-least-squares IK controller. **5.0 mm** median tracking accuracy at **19.5 ms** end-to-end latency, plus a released 132-trajectory replayable-motion dataset. Published at ACM MMSys 2026.
+- **ARBot** ([site](https://cake.wpi.edu/arbot-website/) · [code](https://github.com/cake-lab/ARBot)): a ROS 2 real-time teleoperation-and-replay framework driving a 6-DoF PiPER arm with a position-based QP + damped-least-squares IK controller. In the version published at ACM MMSys 2026 (ARBot v1): **5.0 mm** median tracking error and **19.5 ms** median end-to-end latency in phone mode, plus a released 132-trajectory human-motion dataset.
 - **robot-doctor** ([code](https://github.com/harshkchhajed/robot-doctor)): a pure-Python tool that reads ROS 2 bag files (`mcap` or `sqlite3`) and reports findings such as low controller rates, each backed by evidence from the bag. No ROS install needed.
 - **RoboFusion** ([code](https://github.com/harshkchhajed/RoboFusion)): an IMU + vision sensor-fusion stack teleoperating a 4-DOF OpenManipulator-X arm, raising gesture-recognition accuracy from 80% to 95%.
 - **Chance-Constrained RRT** ([code](https://github.com/harshkchhajed/MotionPlanningProjects/tree/main/FinalProject/code)): sampling-based motion planning under uncertainty, integrated with OMPL in C++, improving success rate by 20% and cutting planning time by 33% versus RRT and RRT*.
 
 ## Experience
 
-- **Research Engineer, Worcester Polytechnic Institute**: building a ROS 2 mobile-manipulator test bed for AR evaluation (500 Hz `ros2_control` loop, custom IK, synchronized multi-camera rig, Gazebo/RViz2 digital twin).
+- **Research Engineer, Worcester Polytechnic Institute**: building a ROS 2 mobile-manipulator test bed for AR evaluation (100 Hz IK and safety command loop on the real arm, 500 Hz `ros2_control` in the Gazebo twin, custom IK, synchronized multi-camera rig, Gazebo/RViz2 digital twin).
 - **Research Assistant, Worcester Polytechnic Institute**: created ARBot (above) and validated it in an 11-participant study.
 - **Autonomous Mobile Robots Intern, Tangible Synthesis**: ESP32 data-logger and PID tuning on a 500 kg warehouse AMR.
 
